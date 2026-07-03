@@ -1,0 +1,20 @@
+{
+  "crop": "Rice",
+  "disease": "Brown Spot",
+  "symptoms": [
+    "oval or circular spots",
+    "dark brown spots with yellow halos",
+    "leaves drying up",
+    "greyish centers in older spots"
+  ],
+  "organic_remedies": [
+    "Apply potassium-rich organic fertilizer or wood ash",
+    "Seed treatment with bio-control agents like Trichoderma",
+    "Spraying fermented cow dung extract"
+  ],
+  "prevention": [
+    "Improve soil fertility and drainage",
+    "Use clean, healthy seeds for sowing",
+    "Balanced nutrition management"
+  ]
+}

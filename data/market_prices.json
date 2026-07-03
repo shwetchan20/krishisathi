@@ -1,0 +1,28 @@
+{
+    "Tomato": {
+        "Delhi": {
+            "price": 34
+        },
+        "Mumbai": {
+            "price": 30
+        },
+        "Lucknow": {
+            "price": 28
+        }
+    },
+    "Rice": {
+        "Delhi": {
+            "price": 52
+        }
+    },
+    "Cotton": {
+        "Delhi": {
+            "price": 79
+        }
+    },
+    "Soybean": {
+        "Delhi": {
+            "price": 64
+        }
+    }
+}

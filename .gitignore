@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Environment
+.env
+
+# Pytest
+.pytest_cache/
+
+# Audio
+*.wav
+
+# Zip
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+.venv/
+.env
+
+__pycache__/
+*.pyc
+
+.pytest_cache/
+
+*.wav
+*.zip
+*.faiss
+
+test_env.py
+verify_gemini_key.py

@@ -1,0 +1,19 @@
+{
+  "crop": "Cotton",
+  "disease": "Leaf Curl Virus",
+  "symptoms": [
+    "upward leaf curling",
+    "thickening of veins",
+    "stunted plant growth",
+    "cup-shaped leaf outgrowths"
+  ],
+  "organic_remedies": [
+    "Uproot and bury infected plants",
+    "Spray neem oil to control whitefly vector"
+  ],
+  "prevention": [
+    "Grow virus-resistant cotton varieties",
+    "Control weeds that host the virus",
+    "Use yellow sticky traps to capture whiteflies"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "crop": "Soybean",
+  "disease": "Rust",
+  "symptoms": [
+    "tiny grey spots on lower leaves",
+    "reddish brown pustules on undersides",
+    "premature defoliation",
+    "yellowing canopy"
+  ],
+  "organic_remedies": [
+    "Apply sulfur-based organic sprays",
+    "Spray diluted baking soda solution",
+    "Remove and destroy severely affected leaves"
+  ],
+  "prevention": [
+    "Early planting to avoid high humidity season",
+    "Wide row spacing to reduce moisture retention",
+    "Use rust-tolerant crop cultivars"
+  ]
+}

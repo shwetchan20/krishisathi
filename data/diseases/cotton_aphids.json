@@ -1,0 +1,20 @@
+{
+  "crop": "Cotton",
+  "disease": "Aphids",
+  "symptoms": [
+    "curled leaves",
+    "sticky honeydew",
+    "stunted shoots",
+    "small green or black insects clustered on new growth"
+  ],
+  "organic_remedies": [
+    "Strong spray of water to knock them off",
+    "Insecticidal soap spray",
+    "Neem oil treatment"
+  ],
+  "prevention": [
+    "Encourage ladybugs and lacewings",
+    "Avoid over-fertilizing with nitrogen",
+    "Intercrop with garlic or onions"
+  ]
+}

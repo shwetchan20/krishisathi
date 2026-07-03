@@ -1,0 +1,197 @@
+[
+  {
+    "crop": "Cotton",
+    "disease": "Aphids",
+    "symptoms": [
+      "curled leaves",
+      "sticky honeydew",
+      "stunted shoots",
+      "small green or black insects clustered on new growth"
+    ],
+    "organic_remedies": [
+      "Strong spray of water to knock them off",
+      "Insecticidal soap spray",
+      "Neem oil treatment"
+    ],
+    "prevention": [
+      "Encourage ladybugs and lacewings",
+      "Avoid over-fertilizing with nitrogen",
+      "Intercrop with garlic or onions"
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "disease": "Leaf Curl Virus",
+    "symptoms": [
+      "upward leaf curling",
+      "thickening of veins",
+      "stunted plant growth",
+      "cup-shaped leaf outgrowths"
+    ],
+    "organic_remedies": [
+      "Uproot and bury infected plants",
+      "Spray neem oil to control whitefly vector"
+    ],
+    "prevention": [
+      "Grow virus-resistant cotton varieties",
+      "Control weeds that host the virus",
+      "Use yellow sticky traps to capture whiteflies"
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "disease": "Whitefly",
+    "symptoms": [
+      "sticky honeydew on leaves",
+      "yellowing leaves",
+      "sooty mold growth",
+      "visible tiny white insects under leaves"
+    ],
+    "organic_remedies": [
+      "Neem oil formulation spray",
+      "Starch or soap water spray",
+      "Introduce natural predators like ladybugs"
+    ],
+    "prevention": [
+      "Install yellow sticky traps",
+      "Maintain clean field borders",
+      "Avoid excessive nitrogen fertilizers"
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Blast",
+    "symptoms": [
+      "spindle-shaped lesions",
+      "grey or whitish centers with brown borders",
+      "lesions on nodes causing stem breakage",
+      "blighted panicles"
+    ],
+    "organic_remedies": [
+      "Spray Pseudomonas fluorescens formulation",
+      "Apply compost extract or vermicompost wash",
+      "Avoid nitrogen excess"
+    ],
+    "prevention": [
+      "Burn or plow under infected straw post-harvest",
+      "Use resistant seeds",
+      "Maintain proper water level management in paddies"
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Brown Spot",
+    "symptoms": [
+      "oval or circular spots",
+      "dark brown spots with yellow halos",
+      "leaves drying up",
+      "greyish centers in older spots"
+    ],
+    "organic_remedies": [
+      "Apply potassium-rich organic fertilizer or wood ash",
+      "Seed treatment with bio-control agents like Trichoderma",
+      "Spraying fermented cow dung extract"
+    ],
+    "prevention": [
+      "Improve soil fertility and drainage",
+      "Use clean, healthy seeds for sowing",
+      "Balanced nutrition management"
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "disease": "Rust",
+    "symptoms": [
+      "tiny grey spots on lower leaves",
+      "reddish brown pustules on undersides",
+      "premature defoliation",
+      "yellowing canopy"
+    ],
+    "organic_remedies": [
+      "Apply sulfur-based organic sprays",
+      "Spray diluted baking soda solution",
+      "Remove and destroy severely affected leaves"
+    ],
+    "prevention": [
+      "Early planting to avoid high humidity season",
+      "Wide row spacing to reduce moisture retention",
+      "Use rust-tolerant crop cultivars"
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "disease": "Yellow Mosaic",
+    "symptoms": [
+      "bright yellow patches on leaves",
+      "mottled green and yellow patterns",
+      "puckering or reduction in leaf size",
+      "fewer pods and seeds"
+    ],
+    "organic_remedies": [
+      "Remove infected plants immediately to prevent spread",
+      "Spray neem seed kernel extract to deter whiteflies"
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Control whitefly populations early",
+      "Keep fields free of weeds that serve as alternate hosts"
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "symptoms": [
+      "brown spots",
+      "yellow halo",
+      "lower leaves affected"
+    ],
+    "organic_remedies": [
+      "Neem oil spray",
+      "Remove infected leaves",
+      "Compost tea application"
+    ],
+    "prevention": [
+      "Crop rotation",
+      "Avoid wet foliage"
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "symptoms": [
+      "dark water-soaked spots",
+      "white fungal growth under leaves",
+      "rapid leaf rotting",
+      "brown stem lesions"
+    ],
+    "organic_remedies": [
+      "Copper fungicide spray",
+      "Destroy infected plants immediately"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Provide adequate spacing for airflow",
+      "Drip irrigation to keep leaves dry"
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "symptoms": [
+      "small circular spots",
+      "dark brown margins with grey centers",
+      "yellowing leaves",
+      "early leaf drop"
+    ],
+    "organic_remedies": [
+      "Mulch soil to prevent splash back",
+      "Remove lower leaves to avoid ground contact",
+      "Organic copper-based sprays"
+    ],
+    "prevention": [
+      "Clean garden debris in autumn",
+      "Rotate crop every 3 years",
+      "Avoid overhead watering"
+    ]
+  }
+]

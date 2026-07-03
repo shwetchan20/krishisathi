@@ -1,0 +1,19 @@
+{
+  "crop": "Soybean",
+  "disease": "Yellow Mosaic",
+  "symptoms": [
+    "bright yellow patches on leaves",
+    "mottled green and yellow patterns",
+    "puckering or reduction in leaf size",
+    "fewer pods and seeds"
+  ],
+  "organic_remedies": [
+    "Remove infected plants immediately to prevent spread",
+    "Spray neem seed kernel extract to deter whiteflies"
+  ],
+  "prevention": [
+    "Use certified disease-free seeds",
+    "Control whitefly populations early",
+    "Keep fields free of weeds that serve as alternate hosts"
+  ]
+}

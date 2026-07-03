@@ -1,0 +1,19 @@
+{
+  "crop": "Tomato",
+  "disease": "Late Blight",
+  "symptoms": [
+    "dark water-soaked spots",
+    "white fungal growth under leaves",
+    "rapid leaf rotting",
+    "brown stem lesions"
+  ],
+  "organic_remedies": [
+    "Copper fungicide spray",
+    "Destroy infected plants immediately"
+  ],
+  "prevention": [
+    "Plant resistant varieties",
+    "Provide adequate spacing for airflow",
+    "Drip irrigation to keep leaves dry"
+  ]
+}

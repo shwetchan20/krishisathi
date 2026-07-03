@@ -1,0 +1,20 @@
+{
+  "crop": "Tomato",
+  "disease": "Septoria Leaf Spot",
+  "symptoms": [
+    "small circular spots",
+    "dark brown margins with grey centers",
+    "yellowing leaves",
+    "early leaf drop"
+  ],
+  "organic_remedies": [
+    "Mulch soil to prevent splash back",
+    "Remove lower leaves to avoid ground contact",
+    "Organic copper-based sprays"
+  ],
+  "prevention": [
+    "Clean garden debris in autumn",
+    "Rotate crop every 3 years",
+    "Avoid overhead watering"
+  ]
+}

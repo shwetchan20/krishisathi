@@ -1,0 +1,20 @@
+{
+  "crop": "Rice",
+  "disease": "Blast",
+  "symptoms": [
+    "spindle-shaped lesions",
+    "grey or whitish centers with brown borders",
+    "lesions on nodes causing stem breakage",
+    "blighted panicles"
+  ],
+  "organic_remedies": [
+    "Spray Pseudomonas fluorescens formulation",
+    "Apply compost extract or vermicompost wash",
+    "Avoid nitrogen excess"
+  ],
+  "prevention": [
+    "Burn or plow under infected straw post-harvest",
+    "Use resistant seeds",
+    "Maintain proper water level management in paddies"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "crop": "Tomato",
+  "disease": "Early Blight",
+  "symptoms": [
+    "brown spots",
+    "yellow halo",
+    "lower leaves affected"
+  ],
+  "organic_remedies": [
+    "Neem oil spray",
+    "Remove infected leaves",
+    "Compost tea application"
+  ],
+  "prevention": [
+    "Crop rotation",
+    "Avoid wet foliage"
+  ]
+}

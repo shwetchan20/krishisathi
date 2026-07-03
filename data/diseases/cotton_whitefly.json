@@ -1,0 +1,20 @@
+{
+  "crop": "Cotton",
+  "disease": "Whitefly",
+  "symptoms": [
+    "sticky honeydew on leaves",
+    "yellowing leaves",
+    "sooty mold growth",
+    "visible tiny white insects under leaves"
+  ],
+  "organic_remedies": [
+    "Neem oil formulation spray",
+    "Starch or soap water spray",
+    "Introduce natural predators like ladybugs"
+  ],
+  "prevention": [
+    "Install yellow sticky traps",
+    "Maintain clean field borders",
+    "Avoid excessive nitrogen fertilizers"
+  ]
+}

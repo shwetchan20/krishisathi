@@ -1,0 +1,11 @@
+gradio
+faster-whisper
+google-generativeai
+sentence-transformers
+faiss-cpu
+python-dotenv
+pydantic
+pillow
+opencv-python
+numpy
+pytest
